@@ -1,0 +1,3 @@
+- Gates (Score system)
+- Multiplayer
+- Power hits (flippers hit harder closer to tip)
